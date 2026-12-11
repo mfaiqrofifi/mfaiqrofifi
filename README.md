@@ -9,7 +9,6 @@
 <h3 align="center">Software Engineer from Indonesia</h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mfaiqrofifi&label=Profile%20views&color=0e75b6&style=flat" alt="mfaiqrofifi" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mfaiqrofifi" alt="mfaiqrofifi" /></a> </p>
 <img align="right" alt="Coding" width="300" src="https://cdn.pixabay.com/animation/2024/05/16/21/45/21-45-34-3_512.gif" alt="none">
 
 - 🌱 I’m currently learning **Focusing in BE Framework like Golang, Echo, Microservices, and DDD architecture**

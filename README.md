@@ -21,13 +21,40 @@ I'm a Backend Software Engineer with professional experience in banking and heal
 
 ## Professional Experience
 
-**Banking & Financial Services** — Software Developer · 2026–Present
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Enterprise lending, credit workflows, collateral management, and financial system integrations using C# and .NET.
+### 🏦 Banking & Financial Services
+**Software Developer — Backend**  
+<sub>Jul 2026 – Present</sub>
 
-**Healthcare Technology** — Associate Software Engineer · 2025–2026
+Developing enterprise banking systems across SME lending and collateral management.
 
-Backend APIs, payment integrations, database optimization, automated testing, and production reliability using Node.js.
+- Credit workflows and financial business rules
+- Cross-system integrations and data migration
+- Database development and production troubleshooting
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-A91D22?style=flat-square) ![Oracle](https://img.shields.io/badge/Oracle-C74634?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏥 Healthcare Technology
+**Associate Software Engineer**  
+<sub>Jun 2025 – Apr 2026</sub>
+
+Developed backend services and integrations for digital healthcare applications.
+
+- REST APIs and payment gateway integrations
+- Database query and API performance optimization
+- Automated testing and production troubleshooting
+
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+
+</td>
+</tr>
+</table>
 
 ## Languages & Technologies
 
